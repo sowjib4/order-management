@@ -1,4 +1,4 @@
 apiversion:v1
-kind:pod
+kind:dev
 metadata:
 spec:
